@@ -1,0 +1,6 @@
+{
+  "name": "New Ilam Panchthar Motor Driving Center",
+  "description": "Bilingual (English & Nepali) driving school website, Bikram Sambat calendar, Python-managed CMS & admin dashboard, PWA, and standalone 3D Virtual Trial Simulator in Birtamode, Jhapa, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

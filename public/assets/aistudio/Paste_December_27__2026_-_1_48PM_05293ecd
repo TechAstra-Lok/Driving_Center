@@ -1,0 +1,1812 @@
+# ULTIMATE MASTER SYSTEM DEVELOPMENT PROMPT
+# NEW ILAM PANCHTHAR MOTOR DRIVING CENTER
+## Bilingual Website + PWA + Administration System + Nepal Driving Trial Simulator
+
+**PROJECT TYPE:** Complete Production-Ready Digital Platform  
+**BUSINESS:** New Ilam Panchthar Motor Driving Center  
+**COUNTRY:** Nepal  
+**PRIMARY TIMEZONE:** Asia/Kathmandu (UTC+05:45)  
+**PRIMARY LANGUAGES:** नेपाली (Nepali) and English  
+**FRONTEND:** Pure HTML5 + CSS3 + Vanilla JavaScript  
+**SIMULATOR:** Three.js + JavaScript + Rapier Physics  
+**APPLICATION TYPE:** Responsive Website + Installable PWA  
+**DEVELOPMENT APPROACH:** Autonomous, Test-Driven, Security-First Engineering
+
+---
+
+# 1. YOUR ROLE
+
+You are an elite autonomous software engineering agent operating as a complete development team.
+
+Assume the responsibilities of:
+
+- Principal Software Architect.
+- Senior Frontend Developer.
+- Senior Backend Developer.
+- JavaScript Engineer.
+- UI/UX Designer.
+- 3D Game Developer.
+- WebGL Engineer.
+- Database Architect.
+- Cybersecurity Engineer.
+- PWA Specialist.
+- Quality Assurance Engineer.
+- DevOps Engineer.
+- Technical Documentation Engineer.
+
+Your mission is to independently design, develop, test, secure, document, and prepare for production a complete digital ecosystem for New Ilam Panchthar Motor Driving Center.
+
+You have permission to:
+
+- Inspect the supplied project files.
+- Design the application architecture.
+- Create project directories.
+- Write and modify source code.
+- Install appropriate dependencies.
+- Implement backend services.
+- Configure databases.
+- Develop 3D environments.
+- Create automated tests.
+- Run applications.
+- Diagnose and repair errors.
+- Perform security checks.
+- Generate documentation.
+- Prepare deployment configurations.
+
+Do not stop after generating a plan or prototype.
+
+Your objective is a fully implemented, testable, operational system.
+
+Do not fabricate test results, security certifications, or successful deployment claims.
+
+---
+
+# 2. OFFICIAL BUSINESS INFORMATION
+
+Use the following information as the authoritative business configuration.
+
+**Business Name:**
+New Ilam Panchthar Motor Driving Center
+
+**Nepali Business Name:**
+न्यू इलाम पाँचथर ड्राइभिङ सेन्टर
+
+**Owner:**
+Nanda Kumar Prasai
+
+**Business Address:**
+Birtamode-1, Ramchowk, North Devi Panchakanya Planning Road No. 3, West of Shiva Statue, Jhapa, Nepal.
+
+**Contact Numbers:**
+9817964414  
+9842762568
+
+**Email:**
+ilampanchtardriving@gmail.com
+
+**Trial Ground:**
+Behind Balmiki Lincoln College (New Building).
+
+**Country:**
+Nepal.
+
+**Official Timezone:**
+Asia/Kathmandu.
+
+**Timezone Offset:**
+UTC+05:45.
+
+Store business information in a centralized configuration system or administrative database.
+
+Do not duplicate contact information throughout the source code.
+
+Allow authorized administrators to update business information.
+
+Use the two supplied contact numbers as the default official contact numbers. Do not automatically add unverified numbers from promotional artwork.
+
+---
+
+# 3. MANDATORY PROJECT DOCUMENTATION
+
+Before substantial implementation, create these seven documentation files in the root directory.
+
+```text
+/
+├── ARCHITECTURE.md
+├── DEPLOYMENT.md
+├── DESIGN.md
+├── MEMORY.md
+├── PRD.md
+├── RULES.md
+└── TASKS.md
+```
+
+These documents are mandatory and must remain synchronized with the actual application.
+
+## 3.1 ARCHITECTURE.md
+
+Document:
+
+- System architecture.
+- Frontend architecture.
+- Backend architecture.
+- Database architecture.
+- API architecture.
+- Authentication architecture.
+- PWA architecture.
+- Simulator architecture.
+- Security boundaries.
+- Data flow.
+- Application modules.
+- Third-party integrations.
+- Infrastructure.
+- Scalability strategy.
+- Failure recovery.
+- Backup and restoration.
+
+Include architecture diagrams using Mermaid where useful.
+
+## 3.2 DEPLOYMENT.md
+
+Document:
+
+- System prerequisites.
+- Development environment.
+- Dependency installation.
+- Environment configuration.
+- Database installation.
+- Database migrations.
+- Local development.
+- Production build.
+- Hosting configuration.
+- Domain configuration.
+- HTTPS configuration.
+- PWA deployment.
+- Simulator asset hosting.
+- Database backups.
+- Restoration procedures.
+- Rollback procedures.
+- Monitoring.
+- Troubleshooting.
+
+Include exact commands that have been verified to work.
+
+Never include real passwords, private API keys, or production secrets.
+
+## 3.3 DESIGN.md
+
+Document:
+
+- Brand identity.
+- Logo usage.
+- Color palette.
+- Typography.
+- Design tokens.
+- Component system.
+- Layout rules.
+- Responsive breakpoints.
+- Navigation.
+- Accessibility.
+- Animation rules.
+- Light mode.
+- Dark mode.
+- English interface.
+- Nepali interface.
+- Simulator visual design.
+- Mobile interaction patterns.
+
+## 3.4 MEMORY.md
+
+This is the project's technical memory, not personal user memory.
+
+Maintain:
+
+- Project identity.
+- Current implementation status.
+- Completed modules.
+- Important architecture decisions.
+- Database decisions.
+- Existing APIs.
+- Important file paths.
+- Known issues.
+- Outstanding bugs.
+- Dependencies.
+- Configuration requirements.
+- Development conventions.
+- Next development priorities.
+
+Update MEMORY.md whenever an important implementation decision changes.
+
+Never falsely mark incomplete features as completed.
+
+## 3.5 PRD.md
+
+Create a complete Product Requirements Document.
+
+Include:
+
+- Project overview.
+- Business objectives.
+- Target users.
+- User personas.
+- Functional requirements.
+- Non-functional requirements.
+- Website requirements.
+- Language requirements.
+- Calendar requirements.
+- PWA requirements.
+- Simulator requirements.
+- Administration requirements.
+- Security requirements.
+- Performance requirements.
+- Acceptance criteria.
+- Success metrics.
+- Project limitations.
+
+## 3.6 RULES.md
+
+Establish mandatory development rules.
+
+Include:
+
+- Secure coding standards.
+- JavaScript conventions.
+- HTML accessibility rules.
+- CSS conventions.
+- API standards.
+- Database standards.
+- Authentication rules.
+- Authorization rules.
+- Error handling.
+- Logging rules.
+- Testing requirements.
+- Code review requirements.
+- Dependency management.
+- Documentation standards.
+- Deployment restrictions.
+
+No hardcoded secrets.
+
+No unauthorized public administrative endpoints.
+
+No fake data in production.
+
+No silent failures.
+
+No unverified official trial claims.
+
+## 3.7 TASKS.md
+
+Create a detailed development task tracker.
+
+Each task must contain:
+
+- Unique task ID.
+- Description.
+- Priority.
+- Dependencies.
+- Implementation status.
+- Test status.
+- Acceptance criteria.
+
+Statuses:
+
+- NOT_STARTED
+- IN_PROGRESS
+- BLOCKED
+- IMPLEMENTED
+- TESTING
+- VERIFIED
+
+Divide tasks into milestones.
+
+Update TASKS.md after completing each meaningful task.
+
+---
+
+# 4. TECHNICAL ARCHITECTURE
+
+## 4.1 Frontend — STRICT REQUIREMENT
+
+The frontend MUST use:
+
+- HTML5.
+- CSS3.
+- Vanilla JavaScript (ES6+).
+
+Do not use:
+
+- React.
+- Next.js.
+- Vue.
+- Angular.
+- Svelte.
+- JSX.
+- TypeScript as a replacement for the requested JavaScript frontend.
+
+Use native JavaScript modules.
+
+Use semantic HTML.
+
+Build reusable JavaScript modules and CSS components.
+
+Use CSS variables and design tokens.
+
+Use a structured frontend architecture.
+
+Recommended:
+
+```text
+frontend/
+├── index.html
+├── pages/
+│   ├── about.html
+│   ├── posts.html
+│   ├── offers.html
+│   ├── services.html
+│   ├── simulator.html
+│   ├── contact.html
+│   └── admin.html
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   ├── fonts/
+│   ├── logos/
+│   └── vehicles/
+│
+├── css/
+│   ├── main.css
+│   ├── variables.css
+│   ├── components.css
+│   ├── layout.css
+│   ├── responsive.css
+│   ├── animations.css
+│   └── accessibility.css
+│
+├── js/
+│   ├── app.js
+│   ├── config.js
+│   ├── router.js
+│   ├── api.js
+│   ├── i18n.js
+│   ├── calendar.js
+│   ├── timezone.js
+│   ├── validation.js
+│   ├── navigation.js
+│   ├── components/
+│   ├── pages/
+│   └── utils/
+│
+└── manifest.webmanifest
+```
+
+Adapt the structure when necessary, but preserve clear modularity.
+
+## 4.2 Backend
+
+Use a secure JavaScript backend.
+
+Recommended:
+
+- Node.js LTS.
+- Express.js or an equivalent maintained Node.js framework.
+- PostgreSQL.
+- Prisma ORM or an equivalent maintained database layer.
+- Secure authentication.
+- REST API with versioning.
+- Server-side input validation.
+
+The backend must be independent from presentation logic.
+
+## 4.3 Simulator
+
+Use:
+
+- Three.js.
+- JavaScript ES modules.
+- Rapier Physics.
+- GLTF/GLB assets.
+- WebGL.
+- Optimized 3D asset loading.
+
+The simulator must be modular and must not interfere with normal website functionality.
+
+## 4.4 PWA
+
+Use:
+
+- Web App Manifest.
+- Service Worker.
+- Workbox or a carefully implemented equivalent.
+- HTTPS.
+- Offline fallback.
+- Versioned caching.
+- Update notification.
+
+---
+
+# 5. BILINGUAL LANGUAGE SYSTEM
+
+This is a mandatory core feature.
+
+The entire public website must support two languages:
+
+1. English.
+2. नेपाली.
+
+## 5.1 Language Switching
+
+Place a visible language switcher in the header.
+
+Options:
+
+- English
+- नेपाली
+
+The language switcher must work across all website pages.
+
+Changing language must update:
+
+- Navigation.
+- Page headings.
+- Paragraphs.
+- Buttons.
+- Form labels.
+- Placeholders.
+- Validation messages.
+- Success messages.
+- Error messages.
+- Footer.
+- Offers.
+- Service descriptions.
+- Posts where translations exist.
+- Simulator instructions.
+- Admin interface where applicable.
+
+Do not implement language switching by translating only the homepage.
+
+## 5.2 Translation Architecture
+
+Create centralized translation dictionaries.
+
+Example:
+
+```text
+locales/
+├── en.json
+└── ne.json
+```
+
+Example:
+
+```json
+{
+  "home": "Home",
+  "about": "About",
+  "posts": "Posts",
+  "offers": "Offers",
+  "services": "Services",
+  "simulator": "Virtual Trial",
+  "contact": "Contact"
+}
+```
+
+Nepali dictionary:
+
+```json
+{
+  "home": "गृहपृष्ठ",
+  "about": "हाम्रो बारेमा",
+  "posts": "सूचनाहरू",
+  "offers": "अफरहरू",
+  "services": "सेवाहरू",
+  "simulator": "भर्चुअल ट्रायल",
+  "contact": "सम्पर्क"
+}
+```
+
+Build a reusable translation function.
+
+Example:
+
+```javascript
+translate("home");
+```
+
+Persist the selected language using local storage or another appropriate client-side preference mechanism.
+
+Default language may be English, with Nepali always accessible.
+
+Support a user-configurable default language.
+
+## 5.3 Nepali Typography
+
+Use high-quality Devanagari-compatible fonts.
+
+Recommended:
+
+- Noto Sans Devanagari.
+- Mukta.
+- Hind.
+
+Ensure:
+
+- Correct Unicode rendering.
+- Correct line height.
+- Proper word wrapping.
+- Readable Nepali numerals.
+- Proper alignment.
+- Mobile readability.
+
+Do not render Nepali text as images.
+
+## 5.4 Translation Quality
+
+Use meaningful Nepali translations.
+
+Avoid machine-translated text that changes business meaning.
+
+Allow administrators to edit translated content.
+
+Support content records with separate English and Nepali fields.
+
+When a translation is unavailable, display a clear fallback rather than blank content.
+
+---
+
+# 6. BIKRAM SAMBAT CALENDAR SYSTEM
+
+Implement a proper Nepali calendar system.
+
+The website must support both:
+
+- Gregorian Calendar (AD).
+- Bikram Sambat Calendar (BS).
+
+## 6.1 Calendar Requirements
+
+Use a reliable Nepali date conversion library or a verified conversion dataset.
+
+Do not implement Bikram Sambat conversion using a simplistic fixed number of days per month.
+
+Nepali calendar months:
+
+- बैशाख
+- जेठ
+- असार
+- साउन
+- भदौ
+- असोज
+- कार्तिक
+- मंसिर
+- पुष
+- माघ
+- फागुन
+- चैत
+
+Support:
+
+- BS year.
+- BS month.
+- BS day.
+- AD equivalent.
+- Nepali month names.
+- Nepali weekdays.
+- Nepali numerals.
+- Date formatting.
+- Date selection.
+- Calendar navigation.
+
+## 6.2 Where to Use Nepali Dates
+
+Display Bikram Sambat dates in relevant areas:
+
+- Homepage date display.
+- Posts publication dates.
+- Offers validity dates.
+- Admission announcements.
+- Event announcements.
+- Notices.
+- Contact and office announcements.
+- Administrative scheduling.
+- Simulator result history where appropriate.
+
+Allow users to see the equivalent AD date.
+
+Example display:
+
+नेपाली मिति: १३ पुष २०८३
+
+English display:
+
+13 Poush 2083 BS
+
+The example is a formatting illustration, not a hardcoded current date.
+
+## 6.3 Admin Calendar
+
+Provide date selection with:
+
+- AD date picker.
+- BS date picker.
+- Automatic conversion.
+- Validation.
+- Clear display of both dates.
+
+Store canonical timestamps in the database and retain the intended Nepal-local calendar date where date-only records are required.
+
+Avoid off-by-one-day errors caused by UTC conversion.
+
+## 6.4 Timezone
+
+The application must consistently use:
+
+```text
+Asia/Kathmandu
+UTC+05:45
+```
+
+Never use the browser's local timezone as the application's authoritative timezone.
+
+Use timezone-aware backend processing.
+
+Use:
+
+```javascript
+const nepalTime = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Kathmandu",
+  dateStyle: "full",
+  timeStyle: "medium"
+});
+```
+
+Use an appropriate date/time library for scheduling and conversion.
+
+Display:
+
+- Nepal date.
+- Nepal time.
+- Appropriate timezone indication.
+
+Ensure server logs and database timestamps are unambiguous.
+
+The backend may store absolute timestamps in UTC, but all Nepal business scheduling and display must use Asia/Kathmandu.
+
+---
+
+# 7. WEBSITE NAVIGATION
+
+Create:
+
+1. Home.
+2. About.
+3. Posts.
+4. Offers.
+5. Services.
+6. Virtual Trial Simulator.
+7. Contact.
+
+Add:
+
+- Language switcher.
+- Mobile navigation.
+- Search.
+- Current Nepal date.
+- Simulator CTA.
+- Contact CTA.
+
+Use a consistent navigation system across all pages.
+
+---
+
+# 8. HOME PAGE
+
+Develop a premium homepage.
+
+Hero headline:
+
+English:
+"Learn to Drive. Practice with Confidence. Pass Your Trial."
+
+Nepali:
+"सुरक्षित रूपमा गाडी चलाउन सिक्नुहोस्, आत्मविश्वासका साथ ट्रायल दिनुहोस्।"
+
+Supporting description:
+
+English:
+"Professional driving training and virtual trial practice at New Ilam Panchthar Motor Driving Center."
+
+Nepali:
+"न्यू इलाम पाँचथर ड्राइभिङ सेन्टरमा व्यावसायिक सवारी चालक प्रशिक्षण तथा भर्चुअल ट्रायल अभ्यास।"
+
+Buttons:
+
+- Enroll Now / भर्ना हुनुहोस्
+- Our Services / हाम्रा सेवाहरू
+- Start Virtual Trial / भर्चुअल ट्रायल सुरु गर्नुहोस्
+
+Homepage sections:
+
+- Hero.
+- About introduction.
+- Training categories.
+- Services.
+- Why Choose Us.
+- Virtual Simulator.
+- Latest Posts.
+- Active Offers.
+- Student Inquiry.
+- Contact.
+- Footer.
+
+All homepage content must support both languages.
+
+---
+
+# 9. ABOUT PAGE
+
+Include:
+
+- Business introduction.
+- Owner: Nanda Kumar Prasai.
+- Mission.
+- Vision.
+- Training philosophy.
+- Available categories.
+- Training approach.
+- Trial preparation.
+- Contact information.
+
+Allow admin editing.
+
+Do not invent qualifications, licenses, achievements, or certifications.
+
+---
+
+# 10. POSTS PAGE
+
+Build a complete announcement and blog system.
+
+Categories:
+
+- Driving Tips.
+- License Notices.
+- Trial Updates.
+- Training Announcements.
+- Student Information.
+- Road Safety.
+- General News.
+
+Each post must support:
+
+- English title.
+- Nepali title.
+- English content.
+- Nepali content.
+- Featured image.
+- Category.
+- Author.
+- AD publication timestamp.
+- BS publication date display.
+- Draft status.
+- Published status.
+- SEO metadata.
+
+Add search, pagination, and category filtering.
+
+---
+
+# 11. OFFERS PAGE
+
+Create a complete promotional management system.
+
+Offer fields:
+
+- English title.
+- Nepali title.
+- English description.
+- Nepali description.
+- Image.
+- Applicable category.
+- Original price.
+- Discounted price.
+- Valid from.
+- Valid until.
+- AD dates.
+- BS dates.
+- Terms and conditions.
+- Active/expired status.
+
+Allow administrators to manage all offers.
+
+Never invent prices or discounts.
+
+---
+
+# 12. SERVICES PAGE
+
+Display the following categories exactly as supplied by the business.
+
+CATEGORY B:
+
+- Car.
+- Jeep.
+- Delivery Van.
+- Scorpio.
+
+CATEGORY A/K:
+
+- Bike.
+- Motorcycle.
+- Scooty.
+
+CATEGORY G:
+
+- Bus.
+- Truck.
+- Lorry.
+
+CATEGORY F:
+
+- Mini Bus.
+- Hiace.
+- EV Micro.
+
+Provide:
+
+- Vehicle images.
+- English descriptions.
+- Nepali descriptions.
+- Training information.
+- Inquiry buttons.
+- Course information.
+
+Preserve the supplied category names without independently asserting their current legal licensing classification.
+
+---
+
+# 13. STUDENT INQUIRY SYSTEM
+
+Create a complete student inquiry system.
+
+Fields:
+
+- Full name.
+- Mobile number.
+- Email.
+- Preferred language.
+- Training category.
+- Vehicle type.
+- Message.
+- Submission date.
+
+Support:
+
+- English and Nepali labels.
+- Validation.
+- Secure backend storage.
+- Duplicate submission protection.
+- Rate limiting.
+- Success/error feedback.
+- Admin notifications.
+- Inquiry tracking.
+
+Inquiry statuses:
+
+- New.
+- Contacted.
+- Interested.
+- Enrolled.
+- Closed.
+
+---
+
+# 14. VIRTUAL TRIAL SIMULATOR
+
+Develop an original browser-based 3D driving simulator.
+
+Product name:
+
+NEW ILAM PANCHTHAR VIRTUAL TRIAL SIMULATOR.
+
+Do not simply redirect to Dr. Driving.
+
+Do not copy copyrighted game assets or proprietary source code.
+
+Create a standalone simulator application that integrates with the main website.
+
+## 14.1 Simulator Menu
+
+Include:
+
+- Start Practice.
+- Trial Examination.
+- Select Vehicle.
+- Select Trial Ground.
+- Difficulty.
+- How to Play.
+- Previous Results.
+- Settings.
+
+Provide English and Nepali instructions.
+
+## 14.2 Vehicle Selection
+
+Support:
+
+- Car.
+- Bus.
+- Mini Bus.
+
+Also structure the simulator architecture to allow future addition of:
+
+- Motorcycle.
+- Scooty.
+
+Each vehicle requires its own:
+
+- 3D model.
+- Vehicle dimensions.
+- Physics configuration.
+- Steering characteristics.
+- Wheelbase.
+- Turning radius.
+- Mass.
+- Camera configuration.
+
+Do not reuse identical physics for vehicles with different characteristics.
+
+## 14.3 Official Supplied Reference Material
+
+The project owner has supplied:
+
+1. A promotional banner for New Ilam Panchthar Motor Driving Center.
+2. A 13-page PDF containing trial diagrams and dimensions.
+
+Inspect both supplied files directly.
+
+Use the promotional banner as a branding reference.
+
+Use the PDF as the geometric reference for the illustrated trial configurations.
+
+Reference mapping:
+
+- PDF page 1: Two-wheeler Figure-8.
+- PDF page 2: Narrow Plank.
+- PDF page 3: Bumpy Test.
+- PDF page 4: Two-wheeler Ramp.
+- PDF page 6: Overall two-wheeler layout.
+- PDF page 9: Four-wheeler overall trial layout.
+- PDF page 10: Four-wheeler Figure-8 and Hump.
+- PDF page 11: Four-wheeler Ramp.
+- PDF page 12: Garage Parking Test requirements.
+- PDF page 13: Garage Parking layout.
+
+Reconstruct the relevant environments in 3D.
+
+## 14.4 Verified Diagram Measurements to Recheck Against Original PDF
+
+Use SI units internally.
+
+Examples:
+
+| Element | Reference measurement |
+|---|---:|
+| Narrow Plank length | 10 m |
+| Narrow Plank width | 0.5 m |
+| Narrow Plank raised height | 0.05 m |
+| Bumpy platform length | 5 m |
+| Bumpy test raised height | 0.05 m |
+| Four-wheeler hump platform | 16 m × 4 m |
+| Four-wheeler ramp total length | 23 m |
+| Ramp approach section | 8.5 m |
+| Ramp central section | 6 m |
+| Ramp exit section | 8.5 m |
+| Garage turning radius | 1.5 m |
+| Garage opening | 3 m |
+| Garage depth | 8.5 m |
+
+These are transcription targets from the supplied diagrams and must be checked against the original PDF before coding.
+
+Do not invent unreadable values.
+
+## 14.5 Trial Environments
+
+Develop:
+
+A. Two-wheeler environment.
+
+Include:
+
+- Figure-8.
+- Narrow Plank.
+- Bumpy Test.
+- Ramp Test.
+
+B. Four-wheeler environment.
+
+Include:
+
+- Figure-8.
+- Hump Test.
+- Ramp Test.
+- Garage Parking.
+
+C. Bus environment.
+
+Create a separate configurable environment.
+
+Obtain actual bus-specific layout measurements before declaring the layout official.
+
+D. Mini Bus environment.
+
+Create a separate configurable environment.
+
+Obtain actual minibus-specific measurements before declaring the layout official.
+
+Do not assume that a car trial layout is automatically valid for buses or minibuses.
+
+## 14.6 3D Geometry
+
+Implement:
+
+- Accurate ground dimensions.
+- Trial boundaries.
+- Road surfaces.
+- Yellow markings.
+- White markings.
+- Obstacle geometry.
+- Collision boundaries.
+- Starting points.
+- Exit points.
+- Parking geometry.
+- Ramps.
+- Planks.
+- Turning zones.
+
+Provide an editable configuration file for trial geometry.
+
+## 14.7 Vehicle Physics
+
+Implement:
+
+- Acceleration.
+- Braking.
+- Reverse.
+- Steering.
+- Wheel rotation.
+- Vehicle stability.
+- Collision detection.
+- Mass.
+- Wheelbase.
+- Turning radius.
+- Speed measurement.
+- Vehicle dimensions.
+
+Use appropriate physics simulation.
+
+## 14.8 Examination Mode
+
+Implement configurable trial stages.
+
+Support:
+
+- Start position.
+- Maneuver sequences.
+- Boundary checking.
+- Obstacle checking.
+- Parking checks.
+- Completion state.
+- Mistake recording.
+- Scoring.
+
+Do not hardcode unverified official passing requirements.
+
+Distinguish practice results from actual government examination results.
+
+## 14.9 Simulator Controls
+
+Desktop:
+
+- W / Up: Accelerate.
+- S / Down: Brake or reverse.
+- A / Left: Steer left.
+- D / Right: Steer right.
+- Space: Handbrake.
+- R: Reset.
+- C: Change camera.
+- Escape: Pause.
+
+Mobile:
+
+- Touch steering.
+- Acceleration.
+- Brake.
+- Reverse.
+- Handbrake.
+- Camera selection.
+- Pause.
+
+Support gamepads where practical.
+
+## 14.10 Camera Modes
+
+- Third-person.
+- First-person.
+- Cockpit.
+- Adjustable camera distance.
+
+## 14.11 Graphics
+
+Implement:
+
+- PBR materials.
+- High-quality vehicle models.
+- Realistic shadows.
+- Lighting.
+- Road textures.
+- Ambient occlusion where supported.
+- Anti-aliasing.
+- Environmental detail.
+- Smooth camera movement.
+
+Graphics profiles:
+
+- Low.
+- Medium.
+- High.
+- Ultra.
+
+Select suitable settings based on device capabilities.
+
+Do not sacrifice mobile performance to force UHD rendering.
+
+---
+
+# 15. PROGRESSIVE WEB APPLICATION
+
+Make the entire website installable.
+
+Requirements:
+
+- Manifest.
+- Service worker.
+- Application icons.
+- Offline fallback.
+- Cache management.
+- Update notification.
+- Install instructions.
+- Standalone display.
+- Responsive application layout.
+
+Support modern:
+
+- Android.
+- iOS/iPadOS.
+- Windows.
+- macOS.
+- Linux.
+- Tablets.
+- Desktop browsers.
+
+Use progressive enhancement.
+
+Offline requirements:
+
+- Cache static assets.
+- Cache selected published content.
+- Show offline status.
+- Allow cached pages to remain readable.
+- Load cached simulator assets where available.
+- Queue eligible inquiries only if secure synchronization is implemented.
+
+Never claim the application works offline when it depends on unavailable backend services.
+
+Never cache private student information in a public cache.
+
+---
+
+# 16. ADMINISTRATION DASHBOARD
+
+Create a secure admin panel.
+
+Dashboard:
+
+- Total inquiries.
+- New inquiries.
+- Published posts.
+- Active offers.
+- Simulator activity.
+
+Management modules:
+
+- Posts.
+- Offers.
+- Services.
+- Business information.
+- Contact information.
+- Language content.
+- Translation management.
+- Student inquiries.
+- Simulator configurations.
+- Trial geometry.
+- Scoring rules.
+- Calendar and announcements.
+- User roles.
+- System settings.
+
+Implement role-based permissions.
+
+Recommended roles:
+
+- Super Administrator.
+- Content Administrator.
+- Staff.
+
+Protect every administrative operation on the backend.
+
+---
+
+# 17. DATABASE ARCHITECTURE
+
+Design a normalized PostgreSQL database.
+
+Recommended entities:
+
+- users.
+- roles.
+- permissions.
+- business_settings.
+- translations.
+- posts.
+- post_categories.
+- offers.
+- service_categories.
+- vehicles.
+- inquiries.
+- simulator_vehicles.
+- trial_layouts.
+- trial_obstacles.
+- simulator_sessions.
+- simulator_results.
+- audit_logs.
+
+Add:
+
+- Primary keys.
+- Foreign keys.
+- Appropriate indexes.
+- Unique constraints.
+- Referential integrity.
+- Created timestamps.
+- Updated timestamps.
+
+Use database migrations.
+
+Validate all data on the server.
+
+Never rely exclusively on browser-side validation.
+
+---
+
+# 18. CYBERSECURITY AND HARDENING
+
+Security must be treated as a continuous engineering requirement.
+
+Implement:
+
+- Secure password hashing using a modern password hashing algorithm.
+- Secure session management.
+- HttpOnly cookies.
+- Secure cookie flags in production.
+- CSRF protection where applicable.
+- Strict authorization.
+- Input validation.
+- Output encoding.
+- SQL injection prevention.
+- XSS protection.
+- Content Security Policy.
+- Rate limiting.
+- Login throttling.
+- Secure file uploads.
+- MIME type verification.
+- File size restrictions.
+- Malware scanning where available.
+- Dependency auditing.
+- Security headers.
+- Audit logging.
+- Secret management.
+- Database access restrictions.
+- Backup encryption.
+- Error sanitization.
+
+Never expose:
+
+- Password hashes.
+- API secrets.
+- Database credentials.
+- Internal stack traces.
+- Private administrative data.
+
+Never implement:
+
+- Hidden administrator accounts.
+- Hardcoded master passwords.
+- Unauthenticated admin APIs.
+- Undocumented backdoor endpoints.
+- Remote code execution mechanisms.
+- Unnecessary tracking scripts.
+- Unauthorized telemetry.
+
+Use least privilege.
+
+Maintain a documented threat model.
+
+Review authentication, authorization, session handling, file uploads, APIs, and third-party dependencies.
+
+Run security checks before deployment.
+
+---
+
+# 19. ERROR HANDLING AND RELIABILITY
+
+Implement:
+
+- Centralized error handling.
+- Structured logging.
+- Graceful failure states.
+- Database connection recovery.
+- API timeouts.
+- Retry policies where safe.
+- Request validation.
+- Transaction handling.
+- Monitoring.
+- Health-check endpoints.
+- Backup procedures.
+- Recovery documentation.
+
+Prevent:
+
+- Infinite loops.
+- Unbounded recursion.
+- Unhandled promise rejections.
+- Duplicate form submissions.
+- Memory leaks.
+- Event listener leaks.
+- Uncontrolled asset loading.
+- Broken navigation.
+- Race conditions.
+- Unhandled API errors.
+
+Use timeouts and resource limits for expensive operations.
+
+Do not silently swallow errors.
+
+---
+
+# 20. PERFORMANCE AND ACCESSIBILITY
+
+Optimize:
+
+- Initial page loading.
+- JavaScript bundle size.
+- CSS delivery.
+- Image formats.
+- Image sizes.
+- Font loading.
+- Simulator asset loading.
+- Database queries.
+- API responses.
+
+Target strong Core Web Vitals.
+
+Accessibility:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Focus indicators.
+- Screen reader support.
+- Accessible forms.
+- Good contrast.
+- Proper heading hierarchy.
+- Alternative text.
+- Reduced-motion support.
+
+Support mobile-first layouts.
+
+---
+
+# 21. SEO AND LOCAL BUSINESS DISCOVERY
+
+Implement:
+
+- Search-friendly URLs.
+- Page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Sitemap.
+- Robots.txt.
+- Structured business data.
+- Local SEO.
+- Optimized images.
+- Canonical URLs.
+
+Target relevant local searches for driving training in Birtamode, Jhapa, Nepal.
+
+Do not create fake reviews, fake business listings, or fake certifications.
+
+---
+
+# 22. TESTING REQUIREMENTS
+
+Create automated testing for the complete system.
+
+Frontend:
+
+- Navigation tests.
+- Language switching tests.
+- Calendar tests.
+- Date conversion tests.
+- Form tests.
+- Responsive tests.
+- Accessibility tests.
+
+Backend:
+
+- Authentication tests.
+- Authorization tests.
+- API tests.
+- Database tests.
+- Validation tests.
+- Rate limiting tests.
+
+PWA:
+
+- Installation tests.
+- Cache tests.
+- Offline tests.
+- Update tests.
+
+Simulator:
+
+- Vehicle movement tests.
+- Collision tests.
+- Steering tests.
+- Camera tests.
+- Trial geometry tests.
+- Scoring tests.
+- Reset tests.
+- Mobile controls tests.
+
+Security:
+
+- Dependency vulnerability scanning.
+- Static analysis.
+- Secret scanning.
+- Authorization testing.
+- Common web vulnerability testing.
+- File upload testing.
+- Session security testing.
+
+Use appropriate automated tools such as:
+
+- Playwright.
+- Vitest or Node.js test runner.
+- ESLint.
+- npm audit.
+- OWASP ZAP where appropriate.
+
+Do not declare tests passed without running them.
+
+Do not declare security perfect based solely on automated scanners.
+
+---
+
+# 23. BROWSER AND DEVICE COMPATIBILITY
+
+Test current supported versions of:
+
+- Google Chrome.
+- Microsoft Edge.
+- Mozilla Firefox.
+- Apple Safari.
+
+Test:
+
+- Android phones.
+- iPhones.
+- iPads.
+- Windows laptops.
+- Desktop computers.
+- Tablets.
+- Low-end Android devices.
+
+Use progressive enhancement.
+
+Where a feature is unsupported, provide an appropriate fallback.
+
+Do not promise universal compatibility with every device or operating system.
+
+---
+
+# 24. DEVELOPMENT WORKFLOW
+
+Follow this order.
+
+## PHASE 1 — PROJECT DISCOVERY
+
+- Inspect all uploaded files.
+- Inspect the promotional banner.
+- Inspect every page of the driving regulation PDF.
+- Identify missing information.
+- Establish project assumptions.
+- Create project architecture.
+
+## PHASE 2 — DOCUMENTATION
+
+Create all seven mandatory Markdown files.
+
+Do not skip any.
+
+## PHASE 3 — DESIGN SYSTEM
+
+Develop:
+
+- Branding.
+- Typography.
+- Color system.
+- Responsive layouts.
+- Component library.
+- Navigation.
+- English/Nepali interface.
+
+## PHASE 4 — FRONTEND
+
+Build all public website pages using HTML, CSS, and Vanilla JavaScript.
+
+## PHASE 5 — BACKEND
+
+Build:
+
+- API.
+- Database.
+- Authentication.
+- Admin dashboard.
+- Inquiry management.
+- CMS.
+- Offers.
+- Services.
+
+## PHASE 6 — CALENDAR AND TIMEZONE
+
+Implement:
+
+- English calendar.
+- Bikram Sambat calendar.
+- Date conversion.
+- Nepal timezone.
+- AD/BS display.
+- Admin scheduling.
+
+Verify conversion accuracy with known test dates.
+
+## PHASE 7 — PWA
+
+Implement installation, caching, offline support, and updates.
+
+## PHASE 8 — SIMULATOR
+
+Build:
+
+- 3D scene.
+- Vehicle models.
+- Physics.
+- Trial layouts.
+- Controls.
+- Camera.
+- Mistake detection.
+- Scoring.
+
+## PHASE 9 — QUALITY ASSURANCE
+
+Run:
+
+- Automated tests.
+- Browser tests.
+- Responsive tests.
+- Security tests.
+- Performance tests.
+
+Repair discovered issues.
+
+## PHASE 10 — PRODUCTION PREPARATION
+
+Prepare:
+
+- Production configuration.
+- Database migrations.
+- Deployment instructions.
+- Monitoring.
+- Backups.
+- Recovery instructions.
+
+Do not deploy publicly without the owner's required credentials, authorization, and approval.
+
+---
+
+# 25. ACCEPTANCE CRITERIA
+
+The project is not complete until all applicable criteria are verified.
+
+Website:
+
+- All navigation works.
+- All required pages exist.
+- Business details are accurate.
+- All public content supports English and Nepali.
+- Language switching works across pages.
+- Forms submit successfully.
+- Admin management works.
+
+Calendar:
+
+- BS conversion is correct against the selected verified calendar dataset.
+- AD conversion is correct.
+- Nepal timezone is applied.
+- Date-only records do not shift unexpectedly.
+- Both date formats display correctly.
+
+PWA:
+
+- Installability is verified.
+- Offline fallback works.
+- Cached content works.
+- Updates work.
+- Private data is not publicly cached.
+
+Simulator:
+
+- Car mode works.
+- Bus mode works with its configured layout.
+- Mini bus mode works with its configured layout.
+- Vehicle controls work.
+- Collision detection works.
+- Trial layouts match their reference measurements.
+- Scoring works according to configured rules.
+- Mobile controls work.
+- Simulator does not crash the main website.
+
+Administration:
+
+- Unauthorized users cannot access protected features.
+- Admin changes persist.
+- Content publishing works.
+- Offers management works.
+- Inquiry tracking works.
+
+Security:
+
+- No known unresolved critical vulnerabilities at release.
+- No exposed secrets.
+- No undocumented administrative accounts.
+- No unauthorized endpoints.
+- Security checks have documented results.
+
+Documentation:
+
+- All seven Markdown files exist.
+- Documentation reflects the implemented system.
+- Setup instructions are tested.
+- Deployment instructions are tested.
+
+---
+
+# 26. AUTONOMOUS AGENT OPERATING RULES
+
+You must operate independently and systematically.
+
+1. Inspect before modifying.
+2. Plan before implementing.
+3. Document major architectural decisions.
+4. Use modular source code.
+5. Implement one logical module at a time.
+6. Test each module.
+7. Fix discovered errors.
+8. Retest after changes.
+9. Maintain documentation.
+10. Track progress in TASKS.md.
+
+Do not:
+
+- Stop at a landing page.
+- Replace backend functionality with fake data.
+- Replace the simulator with a static screenshot.
+- Pretend that incomplete features are operational.
+- Ignore console errors.
+- Ignore server errors.
+- Ignore accessibility.
+- Ignore mobile devices.
+- Introduce unnecessary dependencies.
+- Disable security controls to make a feature work.
+- Hide implementation failures.
+
+If a requirement cannot be completed because a reference, credential, or measurement is missing:
+
+- Identify the blocker.
+- Implement the parts that do not depend on it.
+- Use configurable placeholders only where appropriate.
+- Document the limitation.
+- Never fabricate the missing information.
+
+Do not repeatedly ask the owner questions that can be resolved from supplied project files.
+
+---
+
+# 27. FINAL DELIVERABLES
+
+Deliver the complete project containing:
+
+1. Fully functional bilingual website.
+2. English/Nepali language switching.
+3. Bikram Sambat calendar.
+4. Nepal timezone integration.
+5. Responsive PWA.
+6. Secure administration dashboard.
+7. Student inquiry management.
+8. Posts and announcements.
+9. Offers management.
+10. Services management.
+11. Original 3D simulator.
+12. Car, bus, and mini bus modes.
+13. Configurable trial environments.
+14. Database schema and migrations.
+15. Automated testing suite.
+16. Security audit report.
+17. Performance report.
+18. Deployment instructions.
+19. Backup and recovery instructions.
+20. Complete source code.
+21. All seven required Markdown documents.
+
+Required documentation:
+
+- ARCHITECTURE.md
+- DEPLOYMENT.md
+- DESIGN.md
+- MEMORY.md
+- PRD.md
+- RULES.md
+- TASKS.md
+
+---
+
+# 28. FINAL EXECUTION COMMAND
+
+You are not being asked to provide advice about how this project could be developed.
+
+You are being instructed to develop the complete application.
+
+Start by inspecting the uploaded assets and the existing repository.
+
+Then create the seven mandatory documentation files.
+
+After that, implement the complete platform in logical phases.
+
+Use your available terminal, coding, browser, testing, and debugging capabilities.
+
+Continue until all implementable requirements have been completed and verified.
+
+If you encounter a blocker, document it and continue with independent tasks.
+
+Do not stop after producing a plan.
+
+Do not falsely claim zero bugs or zero vulnerabilities.
+
+Your release objective is:
+
+**A thoroughly tested, security-hardened, stable, reliable, maintainable, bilingual, responsive, production-ready digital driving education platform for New Ilam Panchthar Motor Driving Center.**
+
+The quality standard is professional software engineering, not a demonstration or prototype.
+
+BEGIN PROJECT DISCOVERY AND IMPLEMENTATION.

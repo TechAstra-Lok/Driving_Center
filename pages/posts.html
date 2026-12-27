@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posts & Notices — New Ilam Panchthar Motor Driving Center</title>
+    <meta name="description" content="Driving tips, license notices, trial updates, road safety reminders, and bilingual announcements with Bikram Sambat dates." />
+    <meta name="theme-color" content="#0B1D3A" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Mukta:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+    <div id="utility-bar"></div>
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <p class="section-kicker" data-i18n="section_posts_kicker">Latest Notices</p>
+          <h1 data-i18n="posts_title">Posts & Announcements</h1>
+          <p data-i18n="posts_sub"></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div id="posts-cat-tabs" class="tab-group" role="group" aria-label="Post categories"></div>
+            <div class="field" style="min-width:220px;max-width:300px;width:100%;">
+              <label for="posts-search" class="sr-only">Search posts</label>
+              <input id="posts-search" type="search" data-i18n-placeholder="search_placeholder" placeholder="Search posts..." />
+            </div>
+          </div>
+          <div id="posts-list" class="grid-3"></div>
+          <div id="posts-pagination" class="flex-row mt-3" style="justify-content:center;"></div>
+        </div>
+      </section>
+    </main>
+    <div id="post-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="post-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <div id="post-modal-meta" class="meta-inline"></div>
+            <h2 id="post-modal-title" class="section-title mt-1" style="font-size:1.5rem;"></h2>
+          </div>
+          <button id="post-modal-close" type="button" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <div id="post-modal-body" class="prose"></div>
+      </div>
+    </div>
+    <footer id="site-footer"></footer>
+    <script type="module" src="/js/pages/posts.js"></script>
+  </body>
+</html>
